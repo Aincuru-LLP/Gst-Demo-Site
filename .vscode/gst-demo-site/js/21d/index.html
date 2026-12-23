@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21(d) Authorized Representative</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <header class="portal-topbar"><div class="portal-topbar-inner"><div class="portal-title">Apply for Registration Normal Taxpayer</div><a class="context-link" href="#">Click here to see this page in full context</a></div></header>
+  <nav class="gst-main-nav"><a href="#">Dashboard</a><a href="#">Services</a><a href="#">GST Law</a><a href="#">Downloads</a><a href="#">Search Taxpayer</a><a href="#">Help and Taxpayer Facilities</a><a href="#">e-Invoice</a><a href="#">News and Updates</a></nav>
+  <main class="page-shell">
+    <section class="form-card">
+      <div class="section-head"><h2>Details of Authorized Representative</h2></div>
+      <p class="section-lead">Do you have any Authorized Representative <span class="req">*</span></p>
+      <div class="radio-row">
+        <label><input type="radio" name="arEnabled" value="Yes" /> Yes</label>
+        <label><input type="radio" name="arEnabled" value="No" checked /> No</label>
+      </div>
+      <div id="arDetails" style="display:none;">
+        <fieldset class="radio-fieldset">
+          <legend>Type of Authorized Representative</legend>
+          <label><input type="radio" name="arType" value="GST Practitioner" /> GST Practitioner</label>
+          <label><input type="radio" name="arType" value="Other" /> Other</label>
+        </fieldset>
+        <div id="arPractitioner" class="conditional-section" style="display:none;">
+          <h3 class="subhead">GST Practitioner</h3>
+          <div class="grid-2">
+            <div class="field-group"><label class="field-label" for="arEnrolment">Enrolment ID <span class="req">*</span></label><input id="arEnrolment" class="input-control" placeholder="Enter Enrolment ID" /></div>
+            <div class="field-group"><label>&nbsp;</label><button id="arSearch" class="btn btn-primary" type="button">SEARCH</button></div>
+          </div>
+        </div>
+        <div id="arOther" class="conditional-section" style="display:none;">
+          <h3 class="subhead">Name of Person</h3>
+          <div class="grid-3">
+            <div class="field-group"><label class="field-label" for="arFirstName">First Name <span class="req">*</span></label><input id="arFirstName" class="input-control" placeholder="Enter First Name" /></div>
+            <div class="field-group"><label class="field-label" for="arMiddleName">Middle Name</label><input id="arMiddleName" class="input-control" placeholder="Enter Middle Name" /></div>
+            <div class="field-group"><label class="field-label" for="arLastName">Last Name</label><input id="arLastName" class="input-control" placeholder="Enter Last Name" /></div>
+          </div>
+          <div class="grid-3">
+            <div class="field-group"><label class="field-label" for="arDesignation">Designation / Status <span class="req">*</span></label><input id="arDesignation" class="input-control" placeholder="Enter Designation" /></div>
+            <div class="field-group"><label class="field-label" for="arMobile">Mobile Number <span class="req">*</span></label><input id="arMobile" class="input-control" placeholder="Enter Mobile Number" /></div>
+            <div class="field-group"><label class="field-label" for="arEmail">Email Address <span class="req">*</span></label><input id="arEmail" class="input-control" placeholder="Enter Email Address" /></div>
+          </div>
+          <div class="grid-3">
+            <div class="field-group"><label class="field-label" for="arPan">Permanent Account Number (PAN)</label><input id="arPan" class="input-control" placeholder="Enter PAN" /></div>
+            <div class="field-group"><label class="field-label" for="arAadhaar">Aadhaar Number</label><input id="arAadhaar" class="input-control" placeholder="Enter Aadhaar Number" /></div>
+            <div class="field-group"><label class="field-label" for="arTelephone">Telephone Number (with STD Code)</label><input id="arTelephone" class="input-control" placeholder="Enter Telephone Number" /></div>
+          </div>
+        </div>
+      </div>
+      <div id="arErr" class="error-banner" aria-live="polite"></div>
+      <div class="action-bar action-bar-end"><button class="btn btn-outline" type="button">BACK</button><button id="arSave" class="btn btn-primary" type="button">SAVE &amp; CONTINUE</button></div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>21(k) Verification</title><link rel="stylesheet" href="../../css/styles.css"></head>
+<body>
+<header class="portal-topbar"><div class="portal-topbar-inner"><div class="portal-title">Apply for Registration Normal Taxpayer</div></div></header>
+<nav class="gst-main-nav"><a href="#">Dashboard</a><a href="#">Services</a><a href="#">GST Law</a><a href="#">Downloads</a></nav>
+<main class="page-shell"><section class="form-card">
+<div class="section-head"><h2>Verification</h2></div>
+<div id="rule14aNotice" class="error-banner" style="display:none">Aadhaar Authentication is mandatory to avail option under Rule 14A. Change the category in Business Details or opt for Aadhaar Authentication.</div>
+<label class="check-inline"><input id="verifyCheck" type="checkbox"> I hereby solemnly affirm and declare that the information given herein above is true and correct.</label>
+<div class="grid-3" style="margin-top:14px">
+<div class="field-group"><label class="field-label" for="authorizedName">Name of Authorized Signatory <span class="req">*</span></label><select id="authorizedName" class="input-control"><option value="">Select</option><option>ANUMANDLA [CBAPA1598K]</option></select></div>
+<div class="field-group"><label class="field-label" for="place">Place <span class="req">*</span></label><input id="place" class="input-control" placeholder="Enter Place"></div>
+<div class="field-group"><label class="field-label" for="designation">Designation / Status <span class="req">*</span></label><input id="designation" class="input-control" placeholder="Enter Designation"></div>
+</div>
+<div id="verifyErr" class="error-banner"></div>
+<div class="action-bar action-bar-end"><button class="btn btn-outline" type="button">BACK</button><button id="submitDsc" class="btn btn-primary" type="button">SUBMIT WITH DSC</button><button id="submitEvc" class="btn btn-primary" type="button">SUBMIT WITH EVC</button></div>
+</section></main>
+<div id="warningModal" class="modal" role="dialog"><div class="modal-card"><div class="modal-icon modal-icon-warn">!</div><h3>Warning</h3><p>These information are being collected under the proposed Goods and Services Tax Act, 2017. Incorrect or misleading information may attract penalties under the GST regime.</p><div class="modal-actions"><button id="warningCancel" class="btn btn-outline" type="button">CANCEL</button><button id="warningProceed" class="btn btn-primary" type="button">PROCEED</button></div></div></div>
+<div id="otpModal" class="modal" role="dialog"><div class="modal-card"><h3>OTP Verification</h3><p>OTP has been sent to the email/mobile registered at GST Portal.</p><input id="otp" class="input-control" placeholder="Enter OTP"><div class="modal-actions" style="margin-top:12px"><button id="otpClose" class="btn btn-outline" type="button">CLOSE</button><button id="otpValidate" class="btn btn-primary" type="button">VALIDATE OTP</button></div></div></div>
+<div id="successModal" class="modal" role="dialog"><div class="modal-card"><div class="modal-icon modal-icon-warn">✓</div><h3>SUCCESS</h3><p>Thank you for submission. Application Reference Number (ARN) will be sent to registered email/mobile after validation.</p><div class="modal-actions"><button id="successOk" class="btn btn-primary" type="button">OK</button></div></div></div>
+<script type="module" src="./app.js"></script>
+</body></html>

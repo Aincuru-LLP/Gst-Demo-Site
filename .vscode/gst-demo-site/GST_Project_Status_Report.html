@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GST Demo Project Status Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; font-size: 14px; color: #222; margin: 32px; max-width: 1100px; }
+    h1 { color: #0b5a6d; } h2 { color: #1d4ed8; margin-top: 28px; }
+    table { border-collapse: collapse; width: 100%; margin: 10px 0 18px; }
+    th { background: #d9eaf0; } th, td { border: 1px solid #777; padding: 8px; vertical-align: top; }
+    .done { color: #177245; font-weight: bold; } .partial { color: #9a6700; font-weight: bold; } .pending { color: #a61b1b; font-weight: bold; }
+    .note { background: #fff4cc; border: 1px solid #d9c56a; padding: 12px; }
+  </style>
+</head>
+<body>
+<h1>GST Registration Demo — Project Status Report</h1>
+<p><b>Purpose:</b> Work completed and remaining for the GST Normal Taxpayer registration demo.</p>
+<p><b>Scope:</b> 21(a) to 21(k). 22-related pages are excluded.</p>
+
+<h2>Overall Summary</h2>
+<table>
+  <tr><th>Area</th><th>Status</th><th>Details</th></tr>
+  <tr><td>Project/UI structure</td><td class="partial">Partially completed</td><td>GST demo shell, styles and registration tab pages exist. Not every standalone tab is fully integrated into one end-to-end flow.</td></tr>
+  <tr><td>21(a)–21(c)</td><td class="partial">Available / partially integrated</td><td>Shared demo and dedicated modules exist. Complete shared-state and backend behavior remains pending.</td></tr>
+  <tr><td>21(d)–21(k)</td><td class="partial">Standalone / partially integrated</td><td>Separate 21(d)–21(k) folders/pages exist; main-flow shared state and end-to-end navigation are incomplete.</td></tr>
+  <tr><td>Live GST integrations</td><td class="pending">Not completed</td><td>No official live backend/API integration.</td></tr>
+  <tr><td>22-related pages</td><td class="done">Excluded</td><td>No 22-related implementation included.</td></tr>
+</table>
+
+<h2>Completed / Available</h2>
+<table>
+  <tr><th>Section</th><th>Available items</th><th>Limitation</th></tr>
+  <tr><td>21(a) Business Details</td><td>Business fields, constitution, radio options, Rule 14A/14B, existing registrations and document flow.</td><td>Not fully connected to every later tab or live backend.</td></tr>
+  <tr><td>21(b) Promoter / Partners</td><td>Stakeholder form, identity/address/map mock, photograph/document handling and stakeholder flows.</td><td>Live portal map/backend validation pending.</td></tr>
+  <tr><td>21(c) Authorized Signatory</td><td>Personal/identity/address sections, document upload and add/save demo flow.</td><td>Demo-level only.</td></tr>
+  <tr><td>21(d) Authorized Representative</td><td>GST Practitioner/Other choices and representative fields.</td><td>Main-flow/backend search integration incomplete.</td></tr>
+  <tr><td>21(e) Principal Place</td><td>Address/map mock, jurisdiction/contact/possession/activity sections and e-Commerce block prototype.</td><td>Live map/geocoding, jurisdiction data and approval backend pending.</td></tr>
+  <tr><td>21(f) Additional Places</td><td>Count/add flow, address mock, possession proof and business activity sections.</td><td>Full place records and duplicate-address checks incomplete.</td></tr>
+  <tr><td>21(g) Goods & Services</td><td>Goods/Services tabs, mock HSN/SAC search, add/delete and limits/restricted-goods prototype.</td><td>Official datasets/backend rules pending.</td></tr>
+  <tr><td>21(h) Bank Accounts</td><td>Count/add form, IFSC/address popup, proof upload and account list prototype.</td><td>Live IFSC/branch lookup incomplete.</td></tr>
+  <tr><td>21(i) State Specific</td><td>Electricity board/unit, CA/consumer, excise fields and popup/validation prototype.</td><td>Official state datasets/rules incomplete.</td></tr>
+  <tr><td>21(j) Aadhaar Authentication</td><td>Yes/No flow, person table and warning/selection prototype.</td><td>No Aadhaar/OTP/GSK/biometric backend.</td></tr>
+  <tr><td>21(k) Verification</td><td>Declaration, signatory fields, DSC/EVC, warning, OTP and success prototype.</td><td>No emSigner/DSC, live OTP, ARN or backend submission.</td></tr>
+</table>
+
+<h2>Not Completed / Pending</h2>
+<table>
+  <tr><th>Pending item</th><th>Status</th></tr>
+  <tr><td>Full 21(a)–21(k) end-to-end integration</td><td>Standalone pages and main prototype are not fully connected with shared state/navigation/save logic.</td></tr>
+  <tr><td>Live GST backend/APIs</td><td>Not available/integrated.</td></tr>
+  <tr><td>Live map/geocoding and Mappils behavior</td><td>Prototype/mock only.</td></tr>
+  <tr><td>PAN/CBDT validation</td><td>Not integrated.</td></tr>
+  <tr><td>IFSC/branch live lookup</td><td>Prototype only.</td></tr>
+  <tr><td>Jurisdiction datasets/live mapping</td><td>Not integrated.</td></tr>
+  <tr><td>Aadhaar/OTP/GSK/biometric workflow</td><td>UI prototypes only.</td></tr>
+  <tr><td>DSC/emSigner and live submission</td><td>UI prototypes only.</td></tr>
+  <tr><td>ARN/acknowledgement backend</td><td>Not integrated.</td></tr>
+  <tr><td>Official GST icons/assets/pixel-exact source</td><td>Not available.</td></tr>
+  <tr><td>Formal cross-device/browser testing</td><td>Not completed.</td></tr>
+</table>
+
+<h2>Current Folder Structure</h2>
+<table>
+  <tr><th>Area</th><th>Location</th></tr>
+  <tr><td>Main shared demo</td><td>gst-demo-site/index.html, css/styles.css, js/storage.js</td></tr>
+  <tr><td>21(a)-21(c)</td><td>js/part-21a.js, js/part-21b.js, js/part-21c.js</td></tr>
+  <tr><td>21(d)-21(k) standalone</td><td>js/21d to js/21k; generally index.html and app.js</td></tr>
+</table>
+
+<h2>Dependencies for Completion</h2>
+<ul>
+  <li>Official GST assets/icons and approved visual references.</li>
+  <li>Official/sandbox APIs or backend access for GST, PAN/CBDT, Aadhaar, OTP, GSK/biometric, IFSC, jurisdiction, HSN/SAC and ARN.</li>
+  <li>DSC/emSigner test environment and test certificates.</li>
+  <li>Approved jurisdiction, state-specific and electricity-board datasets.</li>
+  <li>Map/Mappils API/assets or approved mock data.</li>
+  <li>Acceptance criteria and browser/device test matrix.</li>
+</ul>
+
+<div class="note"><b>Accurate statement:</b> This project currently contains GST-style demo screens and standalone prototypes. It should not be represented as fully integrated, live GST portal replica or production-ready implementation.</div>
+<p><b>22-related pages:</b> Excluded.</p>
+</body>
+</html>

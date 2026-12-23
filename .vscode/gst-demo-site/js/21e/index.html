@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21(e) Principal Place of Business</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <header class="portal-topbar"><div class="portal-topbar-inner"><div class="portal-title">Apply for Registration Normal Taxpayer</div><a class="context-link" href="#">Click here to see this page in full context</a></div></header>
+  <main class="page-shell">
+    <section class="form-card">
+      <div class="section-head"><h2>Details of Principal Place of Business</h2></div>
+      <div class="callout-strip"><strong>Rule 14B / e-Commerce Operator address access</strong><span class="helper-text">Address details may be proposed only after approved address access.</span></div>
+      <div class="conditional-section">
+        <h3 class="subhead">E-Commerce Operator Details</h3>
+        <div class="grid-2">
+          <div class="field-group"><label class="field-label" for="pobEcomGstin">GSTIN of e-Commerce Operator <span class="req">*</span></label><input id="pobEcomGstin" class="input-control" placeholder="Enter GSTIN" /></div>
+          <div class="field-group"><label class="field-label" for="pobEcomName">Legal Name of e-Commerce Operator</label><input id="pobEcomName" class="input-control" readonly /></div>
+        </div>
+        <div class="action-bar"><button id="pobEcomRequest" class="btn btn-primary" type="button">REQUEST APPROVAL</button><button id="pobEcomReset" class="btn btn-outline" type="button">RESET GSTIN</button></div>
+        <div id="pobEcomStatus" class="helper-text"></div>
+      </div>
+      <h3 class="subhead">Address</h3>
+      <div class="map-mock">
+        <div class="map-toolbar"><input id="pobMapSearch" class="input-control map-search" placeholder="Enter Address or Latitude, Longitude" /><button id="pobMapConfirm" class="btn btn-secondary" type="button">Confirm</button></div>
+        <div class="map-canvas"><div class="map-pin-card"><span class="map-pin-dot"></span><span id="pobMapPin">drag the marker to your location</span></div></div>
+      </div>
+      <div class="grid-3">
+        <div class="field-group"><label class="field-label" for="pobPin">PIN Code <span class="req">*</span></label><input id="pobPin" class="input-control" placeholder="Enter PIN Code" /></div>
+        <div class="field-group"><label class="field-label" for="pobState">State <span class="req">*</span></label><input id="pobState" class="input-control" placeholder="Enter State Name" /></div>
+        <div class="field-group"><label class="field-label" for="pobDistrict">District <span class="req">*</span></label><input id="pobDistrict" class="input-control" placeholder="Enter District Name" /></div>
+      </div>
+      <div class="grid-3">
+        <div class="field-group"><label class="field-label" for="pobCity">City / Town / Village <span class="req">*</span></label><input id="pobCity" class="input-control" placeholder="Enter City / Town / Village" /></div>
+        <div class="field-group"><label class="field-label" for="pobLocality">Locality / Sub Locality</label><input id="pobLocality" class="input-control" placeholder="Enter Locality / Sublocality" /></div>
+        <div class="field-group"><label class="field-label" for="pobRoad">Road / Street <span class="req">*</span></label><input id="pobRoad" class="input-control" placeholder="Enter Road / Street / Lane" /></div>
+      </div>
+      <div class="grid-3">
+        <div class="field-group"><label class="field-label" for="pobPremises">Name of the Premises / Building</label><input id="pobPremises" class="input-control" placeholder="Enter Name of Premises / Building" /></div>
+        <div class="field-group"><label class="field-label" for="pobBuilding">Building No. / Flat No. <span class="req">*</span></label><input id="pobBuilding" class="input-control" placeholder="Enter Building No. / Flat No." /></div>
+        <div class="field-group"><label class="field-label" for="pobFloor">Floor No.</label><input id="pobFloor" class="input-control" placeholder="Enter Floor No." /></div>
+      </div>
+      <div class="grid-3">
+        <div class="field-group"><label class="field-label" for="pobLandmark">Nearby Landmark</label><input id="pobLandmark" class="input-control" /></div>
+        <div class="field-group"><label class="field-label" for="pobLatitude">Latitude</label><input id="pobLatitude" class="input-control" /></div>
+        <div class="field-group"><label class="field-label" for="pobLongitude">Longitude</label><input id="pobLongitude" class="input-control" /></div>
+      </div>
+      <div class="action-bar action-bar-center"><button id="pobReset" class="btn btn-navy" type="button">RESET ADDRESS</button><button id="pobStateJurisdiction" class="btn btn-primary" type="button">GET STATE JURISDICTION</button></div>
+      <h3 class="subhead">Jurisdiction</h3>
+      <div class="grid-3">
+        <div class="field-group"><label class="field-label" for="pobStateJur">State Jurisdiction</label><input id="pobStateJur" class="input-control" readonly /></div>
+        <div class="field-group"><label class="field-label" for="pobSector">Sector / Circle / Ward / Charge / Unit <span class="req">*</span></label><select id="pobSector" class="input-control"><option value="">Select</option><option>Central</option><option>Ward 71</option></select></div>
+        <div class="field-group"><label class="field-label" for="pobCenterJur">Center Jurisdiction</label><input id="pobCenterJur" class="input-control" /></div>
+      </div>
+      <h3 class="subhead">Contact Information</h3>
+      <div class="grid-3">
+        <div class="field-group"><label class="field-label" for="pobEmail">Office Email Address <span class="req">*</span></label><input id="pobEmail" class="input-control" /></div>
+        <div class="field-group"><label class="field-label" for="pobTelephone">Office Telephone Number (with STD Code)</label><input id="pobTelephone" class="input-control" /></div>
+        <div class="field-group"><label class="field-label" for="pobMobile">Mobile Number <span class="req">*</span></label><input id="pobMobile" class="input-control" /></div>
+      </div>
+      <h3 class="subhead">Nature of possession of premises <span class="req">*</span></h3>
+      <select id="pobPossession" class="input-control"><option value="">Please Select Category</option><option>Owned</option><option>Leased</option><option>Rented</option><option>Consent</option><option>Shared</option><option>Others</option></select>
+      <div id="pobPossessionDocs" class="upload-box" style="display:none;"><div class="field-label">Proof of Principal Place of Business <span class="req">*</span></div><input type="file" accept=".pdf,.jpg,.jpeg" /></div>
+      <h3 class="subhead">Nature of Business Activity <span class="req">*</span></h3>
+      <div class="grid-3 chip-grid">
+        <label class="chip"><input type="checkbox" /> Bonded Warehouse</label><label class="chip"><input type="checkbox" /> EOU/STP/EHTP Unit</label><label class="chip"><input type="checkbox" /> Export</label><label class="chip"><input type="checkbox" /> Factory / Manufacturing</label><label class="chip"><input type="checkbox" /> Import</label><label class="chip"><input type="checkbox" /> Supplier of Services</label><label class="chip"><input type="checkbox" /> Office / Sale Office</label><label class="chip"><input type="checkbox" /> Retail Business</label><label class="chip"><input type="checkbox" /> Warehouse / Depot</label><label class="chip"><input type="checkbox" /> Wholesale Business</label><label class="chip"><input type="checkbox" /> Works Contract</label><label class="chip"><input type="checkbox" /> Others</label>
+      </div>
+      <div id="pobErr" class="error-banner" aria-live="polite"></div>
+      <div class="action-bar action-bar-end"><button class="btn btn-outline" type="button">BACK</button><button id="pobSave" class="btn btn-primary" type="button">SAVE &amp; CONTINUE</button></div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

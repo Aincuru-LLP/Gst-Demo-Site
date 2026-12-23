@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21(g) Goods and Services</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <header class="portal-topbar"><div class="portal-topbar-inner"><div class="portal-title">Apply for Registration Normal Taxpayer</div><a class="context-link" href="#">Click here to see this page in full context</a></div></header>
+  <nav class="gst-main-nav"><a href="#">Dashboard</a><a href="#">Services</a><a href="#">GST Law</a><a href="#">Downloads</a><a href="#">Search Taxpayer</a><a href="#">Help and Taxpayer Facilities</a><a href="#">e-Invoice</a><a href="#">News and Updates</a></nav>
+  <main class="page-shell">
+    <section class="form-card">
+      <div class="section-head"><h2>Details of Goods / Commodities supplied by the business</h2></div>
+      <p class="section-lead">Please specify up to 5 commodities.</p>
+      <div class="goods-services-tabs">
+        <button id="goodsTab" class="tab-inline active" type="button">Goods</button>
+        <button id="servicesTab" class="tab-inline" type="button">Services</button>
+      </div>
+
+      <div id="goodsPanel">
+        <div class="field-group">
+          <label class="field-label" for="hsnSearch">Search HSN Chapter by Name or Code</label>
+          <input id="hsnSearch" class="input-control" maxlength="4" placeholder="Search HSN Chapter by Name or Code" />
+        </div>
+        <div id="goodsRestrictedNote" class="helper-text">
+          Select HSN in compliance with eligibility to opt for composition levy under Section 10.
+        </div>
+        <div id="hsnResults" class="stakeholder-list" style="display:none;"></div>
+        <h3 class="subhead">Details of Goods / Commodities</h3>
+        <div id="goodsList" class="stakeholder-list"></div>
+      </div>
+
+      <div id="servicesPanel" style="display:none;">
+        <div class="field-group">
+          <label class="field-label" for="sacSearch">Search Service Classification Code</label>
+          <input id="sacSearch" class="input-control" placeholder="Search Service Classification Code" />
+        </div>
+        <h3 class="subhead">Details of Services</h3>
+        <div id="servicesList" class="stakeholder-list"></div>
+      </div>
+
+      <div id="g21Err" class="error-banner" aria-live="polite"></div>
+      <div class="action-bar action-bar-end">
+        <button class="btn btn-outline" type="button">BACK</button>
+        <button id="g21Save" class="btn btn-primary" type="button">SAVE &amp; CONTINUE</button>
+      </div>
+    </section>
+  </main>
+  <div id="g21ErrorModal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-icon modal-icon-err">×</div>
+      <h3 class="modal-title">Error</h3>
+      <p id="g21ErrorText" class="modal-message"></p>
+      <div class="modal-actions"><button id="g21ErrorOk" class="btn btn-outline" type="button">OK</button></div>
+    </div>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

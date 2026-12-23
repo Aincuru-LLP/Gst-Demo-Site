@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21(f) Additional Places of Business</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <header class="portal-topbar"><div class="portal-topbar-inner"><div class="portal-title">Apply for Registration Normal Taxpayer</div><a class="context-link" href="#">Click here to see this page in full context</a></div></header>
+  <nav class="gst-main-nav"><a href="#">Dashboard</a><a href="#">Services</a><a href="#">GST Law</a><a href="#">Downloads</a><a href="#">Search Taxpayer</a><a href="#">Help and Taxpayer Facilities</a><a href="#">e-Invoice</a><a href="#">News and Updates</a></nav>
+  <main class="page-shell">
+    <section class="form-card">
+      <div class="section-head"><h2>Details of Additional Places of your Business</h2></div>
+      <p class="section-lead">Enter the number of additional places of business and click the ADD NEW button. Enter the details similarly like Principal Place of Business Details provided above.</p>
+      <div class="mandatory-note"><span>*</span> indicates mandatory fields</div>
+      <div class="field-group" style="max-width:420px;">
+        <label class="field-label" for="apbCount">Number of additional places <span class="req">*</span></label>
+        <input id="apbCount" class="input-control" type="number" min="1" max="9999" value="1" />
+      </div>
+      <div id="apbEmpty" class="stakeholder-list">No records added for Additional Place of Business. Add at least one record to proceed.</div>
+      <div id="apbForm" class="conditional-section" style="display:none;">
+        <h3 class="subhead">Additional Place of Business</h3>
+        <div class="map-mock">
+          <div class="map-toolbar"><input id="apbMapSearch" class="input-control map-search" placeholder="Enter address or Latitude, Longitude" /><button id="apbMapConfirm" class="btn btn-secondary" type="button">Confirm</button></div>
+          <div class="map-canvas"><div class="map-pin-card"><span class="map-pin-dot"></span><span id="apbMapPin">drag the marker to your location</span></div></div>
+        </div>
+        <div class="grid-3">
+          <div class="field-group"><label class="field-label" for="apbPin">PIN Code <span class="req">*</span></label><input id="apbPin" class="input-control" placeholder="Enter PIN Code" /></div>
+          <div class="field-group"><label class="field-label" for="apbState">State <span class="req">*</span></label><input id="apbState" class="input-control" placeholder="Enter State Name" /></div>
+          <div class="field-group"><label class="field-label" for="apbDistrict">District <span class="req">*</span></label><input id="apbDistrict" class="input-control" placeholder="Enter District Name" /></div>
+        </div>
+        <div class="grid-3">
+          <div class="field-group"><label class="field-label" for="apbCity">City / Town / Village <span class="req">*</span></label><input id="apbCity" class="input-control" /></div>
+          <div class="field-group"><label class="field-label" for="apbLocality">Locality / Sub Locality</label><input id="apbLocality" class="input-control" /></div>
+          <div class="field-group"><label class="field-label" for="apbRoad">Road / Street <span class="req">*</span></label><input id="apbRoad" class="input-control" /></div>
+        </div>
+        <div class="grid-3">
+          <div class="field-group"><label class="field-label" for="apbPremises">Name of the Premises / Building</label><input id="apbPremises" class="input-control" /></div>
+          <div class="field-group"><label class="field-label" for="apbBuilding">Building No. / Flat No. <span class="req">*</span></label><input id="apbBuilding" class="input-control" /></div>
+          <div class="field-group"><label class="field-label" for="apbFloor">Floor No.</label><input id="apbFloor" class="input-control" /></div>
+        </div>
+        <h3 class="subhead">Nature of possession of premises <span class="req">*</span></h3>
+        <select id="apbPossession" class="input-control">
+          <option value="">Please Select Category</option>
+          <option>Consent</option><option>Leased</option><option>Own</option><option>Rented</option><option>Shared</option><option>Others</option>
+        </select>
+        <div id="apbProof" class="upload-box" style="display:none;">
+          <div class="field-label">Proof of Additional Place of Business <span class="req">*</span></div>
+          <div class="helper-text">PDF/JPEG only • Maximum 2 documents • Maximum 1 MB</div>
+          <input type="file" accept=".pdf,.jpg,.jpeg" />
+        </div>
+        <h3 class="subhead">Nature of Business Activity <span class="req">*</span></h3>
+        <div class="grid-3 chip-grid">
+          <label class="chip"><input type="checkbox" /> Bonded Warehouse</label>
+          <label class="chip"><input type="checkbox" /> EOU/STP/EHTP Unit</label>
+          <label class="chip"><input type="checkbox" /> Export</label>
+          <label class="chip"><input type="checkbox" /> Factory / Manufacturing</label>
+          <label class="chip"><input type="checkbox" /> Import</label>
+          <label class="chip"><input type="checkbox" /> Supplier of Services</label>
+          <label class="chip"><input type="checkbox" /> Leasing Business</label>
+          <label class="chip"><input type="checkbox" /> Office / Sale Office</label>
+          <label class="chip"><input type="checkbox" /> Recipient of Goods or Services</label>
+          <label class="chip"><input type="checkbox" /> Retail Business</label>
+          <label class="chip"><input type="checkbox" /> Warehouse / Depot</label>
+          <label class="chip"><input type="checkbox" /> Wholesale Business</label>
+          <label class="chip"><input type="checkbox" /> Works Contract</label>
+          <label class="chip"><input type="checkbox" /> Others</label>
+        </div>
+      </div>
+      <div id="apbList" class="stakeholder-list" style="display:none;"></div>
+      <div id="apbErr" class="error-banner" aria-live="polite"></div>
+      <div class="action-bar action-bar-end">
+        <button class="btn btn-outline" type="button">BACK</button>
+        <button id="apbAdd" class="btn btn-primary" type="button">ADD NEW</button>
+        <button id="apbContinue" class="btn btn-muted" type="button" disabled>CONTINUE</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

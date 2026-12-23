@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>21(h) Bank Accounts</title><link rel="stylesheet" href="../../css/styles.css"></head>
+<body>
+<header class="portal-topbar"><div class="portal-topbar-inner"><div class="portal-title">Apply for Registration Normal Taxpayer</div><a class="context-link" href="#">Click here to see this page in full context</a></div></header>
+<nav class="gst-main-nav"><a href="#">Dashboard</a><a href="#">Services</a><a href="#">GST Law</a><a href="#">Downloads</a><a href="#">Search Taxpayer</a></nav>
+<main class="page-shell"><section class="form-card">
+<div class="section-head"><h2>Details of Bank Account(s)</h2></div>
+<div class="mandatory-note"><span>*</span> indicates mandatory fields</div>
+<div class="field-group" style="max-width:420px"><label class="field-label" for="bankCount">Total Number of Bank Accounts maintained <span class="req">*</span></label><input id="bankCount" class="input-control" type="number" min="0" max="10" value="0"></div>
+<div id="bankEmpty" class="stakeholder-list">No records added for Bank Accounts. Furnishing bank account details at the time of registration is optional.</div>
+<div id="bankForm" style="display:none">
+<h3 class="subhead">Details of Bank Account</h3>
+<div class="grid-3">
+<div class="field-group"><label class="field-label" for="accountNumber">Account Number <span class="req">*</span></label><input id="accountNumber" class="input-control" placeholder="Enter Account Number"></div>
+<div class="field-group"><label class="field-label" for="accountType">Type of Account <span class="req">*</span></label><select id="accountType" class="input-control"><option value="">Select</option><option>Saving Account</option><option>Current Account</option></select></div>
+<div class="field-group"><label class="field-label" for="ifsc">Enter Bank IFSC <span class="req">*</span></label><div class="inline-action"><input id="ifsc" class="input-control" placeholder="Enter IFSC for Bank"><button id="getAddress" class="btn btn-primary btn-small" type="button">GET ADDRESS</button></div></div>
+</div>
+<a href="#" id="findIfsc">I don't know your IFSC? Click here to find your IFSC Code</a>
+<h3 class="subhead">Document Upload</h3>
+<div class="upload-box"><div class="field-label">Proof of Details of Bank Account <span class="req">*</span></div><div class="helper-text">PDF/JPEG, maximum 1 MB; upload Bank Statement / Cancelled Cheque / First page of Passbook</div><input id="bankProof" type="file" accept=".pdf,.jpg,.jpeg"></div>
+<div id="bankAddress" class="stakeholder-list" style="display:none"></div>
+</div>
+<div id="bankList" class="stakeholder-list" style="display:none"></div>
+<div id="bankErr" class="error-banner"></div>
+<div class="action-bar action-bar-end"><button class="btn btn-outline" type="button">BACK</button><button id="bankAdd" class="btn btn-primary" type="button">ADD NEW</button><button id="bankSave" class="btn btn-primary" type="button" style="display:none">SAVE & CONTINUE</button></div>
+</section></main>
+<div id="branchModal" class="modal" role="dialog"><div class="modal-card" style="max-width:720px;text-align:left"><h3 class="modal-title">Branch and Address</h3>
+<div class="grid-3"><select id="branchBank" class="input-control"><option>Ahmedabad Mercantile Cooperative Bank</option></select><select id="branchState" class="input-control"><option>Gujarat</option></select><select id="branchDistrict" class="input-control"><option>Gandhinagar</option></select></div>
+<label><input type="radio" name="branch" checked> AMCB0660023-SARDAR SHOPING CENTRE, DEHGAM-382305</label>
+<div class="modal-actions"><button id="branchCancel" class="btn btn-outline" type="button">CANCEL</button><button id="branchSave" class="btn btn-primary" type="button">SAVE</button></div></div></div>
+<script type="module" src="./app.js"></script>
+</body></html>
