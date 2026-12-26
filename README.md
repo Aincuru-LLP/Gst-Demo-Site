@@ -14,6 +14,14 @@ npm run build      # type check and production build
 npm run test:e2e   # Playwright, uses the installed Google Chrome
 ```
 
+## Deploy to Vercel
+
+1. In Vercel choose **Add New > Project** and import this GitHub repository. Production branch: `main`.
+2. Keep the detected settings (they come from `vercel.json`) and press **Deploy**. No environment variables are needed.
+
+Every later push to `main` deploys again. Each browser keeps its own applications: a TRN created in one browser
+does not exist in another. Keep the DEMO banner, because the site resembles a government portal.
+
 ## Demo credentials
 
 | Where | Value |
